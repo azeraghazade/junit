@@ -54,7 +54,7 @@ public class LoginServiceTest {
 
     @Test
     @Tag("prosta")
-    @DisplayName(" invalid email test")
+    @DisplayName(" invalid email tet")
     void assertLoginFail4()
     {
         assertFalse(loginService.checkEmail("az@gmail.com"));

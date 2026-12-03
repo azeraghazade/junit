@@ -1,0 +1,7 @@
+username,password,expected
+Admin,Admin123,Success login
+user1,pass1,Invalid username or password
+admin,wrong,Invalid username or password
+wrong,admin123,Invalid username or
+,admin123,Invalid username
+admin,,Invalid password
